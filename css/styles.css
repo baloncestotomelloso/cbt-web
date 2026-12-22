@@ -416,6 +416,7 @@ h1, h2, h3, h4 {
 .etiqueta-equipo.u19 { background: var(--marron); color: var(--dorado); }
 .etiqueta-equipo.derbi { background: var(--marron); color: var(--crema); }
 .etiqueta-equipo.senior { background: var(--verde); color: var(--blanco); }
+.etiqueta-equipo.minibasket { background: var(--dorado); color: var(--verde-oscuro); }
 
 .tarjeta .imagen-real {
   width: 100%;
